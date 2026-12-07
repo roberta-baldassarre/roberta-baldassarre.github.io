@@ -1,0 +1,14 @@
+(()=>{const root=document.getElementById('getaway-map');if(!root)return;const places=[
+['Calistoga',38.58,-122.58,'3 days','2–3 hours','Pools, Nature','calistoga.html'],
+['Monterey',36.60,-121.89,'2 days','2–3 hours','Museums, Coast','monterey.html'],
+['Santa Rosa',38.44,-122.71,'3 days','1–2 hours','Museums, Pools','santa-rosa.html'],
+['Glen Ellen',38.36,-122.52,'Day trip','1–2 hours','Nature, Food','glen-ellen.html'],
+['Lake Tahoe',39.10,-120.03,'3+ days','3+ hours','Nature, Mountains',''],
+['Mendocino',39.31,-123.80,'3+ days','3+ hours','Nature, Coast',''],
+['Yosemite',37.74,-119.59,'3+ days','3+ hours','Nature, Mountains',''],
+['Sea Ranch',38.72,-123.45,'3+ days','2–3 hours','Nature, Coast',''],
+['Gilroy',37.01,-121.57,'Day trip','1–2 hours','Outdoor play',''],
+['Paso Robles',35.63,-120.69,'3+ days','3+ hours','Food, Nature',''],
+['Twain Harte',38.04,-120.23,'3+ days','3+ hours','Nature, Mountains',''],
+['Pine Mountain Lake',37.85,-120.19,'3+ days','3+ hours','Nature, Swimming','']];
+const filters=['duration','drive','activity','status'].map(k=>document.getElementById('map-'+k));const svg=root.querySelector('svg'),pins=root.querySelector('.map-pins'),list=document.getElementById('map-results'),count=document.getElementById('map-count');const ns='http://www.w3.org/2000/svg';const xy=(lat,lon)=>[45+(lon+124.1)*105,35+(39.65-lat)*120];function el(tag,attrs){const e=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));return e}function render(){pins.replaceChildren();list.replaceChildren();const [duration,drive,activity,status]=filters.map(f=>f.value);const found=places.filter(p=>(!duration||p[3]===duration)&&(!drive||p[4]===drive)&&(!activity||p[5].includes(activity))&&(!status||(status==='guide')===Boolean(p[6])));count.textContent=found.length+' destinations';found.forEach((p,i)=>{const [name,lat,lon,d,t,a,url]=p,[x,y]=xy(lat,lon);const li=document.createElement('li');li.id='map-destination-'+i;const title=document.createElement(url?'a':'strong');if(url)title.href=url;title.textContent=(i+1)+'. '+name;const details=document.createElement('p');details.textContent=d+' · '+t+' · '+a+' · '+(url?'Published guide':'Future idea');li.append(title,details);list.append(li);const g=el('g',{});const circle=el('circle',{cx:x,cy:y,r:12,fill:url?'#a34432':'#526747',stroke:'#faf7ed','stroke-width':2});const label=el('text',{x,y:y+4,'text-anchor':'middle',fill:'#fff','font-size':11});label.textContent=i+1;const tip=el('title',{});tip.textContent=name;g.append(tip,circle,label);pins.append(g)});if(!found.length){const li=document.createElement('li');li.textContent='No destinations match. Try changing the filters.';list.append(li)}}filters.forEach(f=>f.addEventListener('change',render));render()})();
