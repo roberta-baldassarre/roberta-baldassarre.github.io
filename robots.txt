@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://roberta-baldassarre.github.io/la-trottola/sitemap.xml
