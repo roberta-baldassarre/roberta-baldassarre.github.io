@@ -1,0 +1,65 @@
+{
+  "source": "Peninsula Open Space Trust social post, November 26, supplied by founder",
+  "status": "research candidates; not verified or published recommendations",
+  "places": [
+    {
+      "name": "Coyote Hills Regional Park",
+      "region": "Fremont",
+      "priority": 1,
+      "idea": "Short marsh walk and visitor center; picnic; optional Ardenwood visit if feasible",
+      "verification": "pending",
+      "crowds": "unknown",
+      "booking": "unknown"
+    },
+    {
+      "name": "Bear Creek Redwoods",
+      "region": "Los Gatos",
+      "priority": 2,
+      "idea": "Short Upper Lake walk and downtown brunch",
+      "verification": "pending",
+      "crowds": "unknown",
+      "booking": "unknown"
+    },
+    {
+      "name": "Cowell-Purisima Trail",
+      "region": "San Mateo County coast",
+      "priority": 3,
+      "idea": "Short coastal out-and-back and Half Moon Bay bakery; supervise near bluffs",
+      "verification": "pending",
+      "crowds": "unknown",
+      "booking": "unknown"
+    },
+    {
+      "name": "Chitactac-Adams Heritage County Park",
+      "region": "Gilroy",
+      "idea": "Short interpretive visit",
+      "verification": "pending",
+      "crowds": "unknown",
+      "booking": "unknown"
+    },
+    {
+      "name": "Sierra Azul Preserve",
+      "region": "Los Gatos",
+      "idea": "Mount Umunhum summit visit; check weather and access",
+      "verification": "pending",
+      "crowds": "unknown",
+      "booking": "unknown"
+    },
+    {
+      "name": "San Vicente Redwoods",
+      "region": "Santa Cruz County",
+      "idea": "Short out-and-back; check pass requirements",
+      "verification": "pending",
+      "crowds": "unknown",
+      "booking": "unknown"
+    },
+    {
+      "name": "Tunitas Creek Beach",
+      "region": "Half Moon Bay",
+      "idea": "Hold until official access and child safety verified",
+      "verification": "pending",
+      "crowds": "unknown",
+      "booking": "unknown"
+    }
+  ]
+}
