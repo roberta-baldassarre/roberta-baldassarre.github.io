@@ -84,6 +84,13 @@
       "region": "San Francisco and other supported cities",
       "mode": "camp and class discovery; potential affiliate partnership; verify program details with providers",
       "automated": false
+    },
+    {
+      "name": "CampHero",
+      "url": "https://camphero.app/camps",
+      "region": "Coverage unverified",
+      "mode": "camp discovery reference; verify details with providers",
+      "automated": false
     }
   ],
   "policy": "Discovery sources are leads, not permission to scrape. Verify with organizers, use original summaries and attribution, and enable automated ingestion only after terms and access review."
