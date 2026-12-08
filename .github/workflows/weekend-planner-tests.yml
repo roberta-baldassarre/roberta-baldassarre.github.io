@@ -1,0 +1,23 @@
+name: Weekend planner regression checks
+on:
+  push:
+    paths:
+      - 'la-trottola/assets/weekend-picks.js'
+      - 'scripts/test-weekend-planner.py'
+      - '.github/workflows/weekend-planner-tests.yml'
+  pull_request:
+    paths:
+      - 'la-trottola/assets/weekend-picks.js'
+      - 'scripts/test-weekend-planner.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check JavaScript syntax
+        run: node --check la-trottola/assets/weekend-picks.js
+      - name: Run catalog regression checks
+        run: python3 scripts/test-weekend-planner.py
