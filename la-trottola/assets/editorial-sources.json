@@ -70,6 +70,13 @@
       "region": "Global",
       "mode": "editorial and travel design inspiration; access unverified",
       "automated": false
+    },
+    {
+      "name": "Sparq Kids",
+      "url": "https://sparqkids.co/places/",
+      "region": "Bay Area",
+      "mode": "playground and family place discovery; verify with official park operators",
+      "automated": false
     }
   ],
   "policy": "Discovery sources are leads, not permission to scrape. Verify with organizers, use original summaries and attribution, and enable automated ingestion only after terms and access review."
