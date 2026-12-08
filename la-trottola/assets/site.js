@@ -3,3 +3,6 @@ const menu=document.querySelector('.menu');menu?.addEventListener('click',()=>{c
 function closeSiteMenu(){if(!menu)return;menu.setAttribute('aria-expanded','false');document.querySelector('header')?.classList.remove('open')}
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu?.getAttribute('aria-expanded')==='true'){closeSiteMenu();menu.focus()}});
 document.querySelectorAll('#navigation a').forEach(link=>link.addEventListener('click',closeSiteMenu));
+
+// Shared mobile navigation; existing desktop links and content remain accessible.
+(()=>{if(!document.querySelector('header .brand')||!document.querySelector('main'))return;const nav=document.createElement('nav');nav.className='lt-mobile-nav';nav.setAttribute('aria-label','Quick navigation');const page=location.pathname.split('/').pop()||'index.html';const links=[['Home','index.html','⌂'],['Explore','explore.html','◇'],['Saved','adventures.html','♡'],['Profile','member.html','○']];for(const [name,href,symbol] of links){const a=document.createElement('a');a.href=href;const i=document.createElement('span');i.textContent=symbol;i.setAttribute('aria-hidden','true');a.append(i,document.createTextNode(name));if(page===href)a.setAttribute('aria-current','page');nav.append(a)}document.body.append(nav);})();
