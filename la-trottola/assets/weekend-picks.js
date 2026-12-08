@@ -5,7 +5,7 @@ function sequence(p,h,i,hours){const tasks=activityTasks[p.n];if(!tasks)return n
 function clock(m){const h=Math.floor(m/60);return (h%12||12)+':'+String(m%60).padStart(2,'0')+(h<12?' AM':' PM')}
 async function forecast(p){
 try{
-const q=new URLSearchParams({latitude:p.lat,longitude:p.lon,hourly:'temperature_2m,precipitation_probability,sunshine_duration',temperature_unit:'fahrenheit',timezone:'America/Los_Angeles',start_date:sat,end_date:sun});
+const q=new URLSearchParams({latitude:p.lat,longitude:p.lon,hourly:'temperature_2m,precipitation_probability,sunshine_duration,wind_gusts_10m',wind_speed_unit:'mph',temperature_unit:'fahrenheit',timezone:'America/Los_Angeles',start_date:sat,end_date:sun});
 const response=await fetch('https://api.open-meteo.com/v1/forecast?'+q,{signal:AbortSignal.timeout(12000)});
 if(!response.ok)throw Error();
 const h=(await response.json()).hourly;
@@ -18,12 +18,12 @@ if(p.n==='Cowell-Purisima coastal trail'&&start+hours>17)continue;if(date<today|
 const times=h.time.slice(i,i+hours),temps=h.temperature_2m.slice(i,i+hours),rain=h.precipitation_probability.slice(i,i+hours),sunshine=h.sunshine_duration.slice(i,i+hours);
 if(times.length!==hours||times.some(t=>t.slice(0,10)!==date)||[...temps,...rain,...sunshine].some(v=>!Number.isFinite(v)))continue;
 const temp=temps.reduce((a,b)=>a+b,0)/hours,wet=Math.max(...rain),sun= sunshine.reduce((a,b)=>a+b,0)/3600;
-const seq=sequence(p,h,i,hours);if(!seq)continue;const score=seq.score/Math.max(1,hours)*2+(sun/hours)*45+Math.min(temp,78)*.7-wet*.5-Math.max(0,temp-85)*2-p.drive/60;
-options.push({date,start,temp,wet,sun,score,schedule:seq.schedule});
+const gusts=h.wind_gusts_10m?.slice(i,i+hours)||[];const gust=gusts.length===hours&&gusts.every(Number.isFinite)?Math.max(...gusts):null;const coastal=/coastal|waterfront|Point Reyes|Half Moon Bay|Tiburon|Fort Mason|Alameda/i.test(p.n);if(coastal&&gust!==null&&gust>=35)continue;const seq=sequence(p,h,i,hours);if(!seq)continue;const score=seq.score/Math.max(1,hours)*2+(sun/hours)*45+Math.min(temp,78)*.7-wet*.5-Math.max(0,temp-85)*2-p.drive/60-(gust===null?0:Math.max(0,gust-15)*(coastal?1.5:.5));
+options.push({date,start,temp,wet,sun,gust,score,schedule:seq.schedule});
 }
 options.sort((a,b)=>b.score-a.score);
 const x=options[0];if(!x)throw Error();
 const fmt=n=>(n%12||12)+(n<12?' AM':' PM');
-return {...p,score:x.score,date:x.date,windowStart:x.start,windowEnd:x.start+hours,schedule:x.schedule,weather:(x.date===sat?'Saturday':'Sunday')+' · '+fmt(x.start)+'–'+fmt(x.start+hours)+' · '+Math.round(x.temp)+'°F avg · '+Math.round(x.sun*10)/10+'h sunshine · up to '+x.wet+'% hourly rain chance'};
+return {...p,score:x.score,date:x.date,windowStart:x.start,windowEnd:x.start+hours,schedule:x.schedule,weather:(x.date===sat?'Saturday':'Sunday')+' · '+fmt(x.start)+'–'+fmt(x.start+hours)+' · '+Math.round(x.temp)+'°F avg · '+Math.round(x.sun*10)/10+'h sunshine · up to '+x.wet+'% hourly rain chance · '+(x.gust===null?'wind forecast unavailable':'gusts up to '+Math.round(x.gust)+' mph')};
 }catch{return {...p,score:null}}
 }draw(choose(places));Promise.all([Promise.all(places.map(forecast)),fetch('assets/weekend-events.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>null)]).then(([all,events])=>{const valid=all.filter(p=>p.score!==null);for(const sf of valid.filter(p=>p.tier==='2 hours')){if(sf&&events?.status==='ok'&&events.weekend_start===sat&&events.weekend_end===sun&&Date.now()-Date.parse(events.updated)<4*86400000){const e=events.events.find(e=>e.start.slice(0,10)===sf.date&&Number(e.start.slice(11,13))>=sf.windowStart&&Number(e.start.slice(11,13))<sf.windowEnd&&/^https:\/\/(www\.)?sfchildrennature\.org\//.test(e.url));if(e&&sf.n==='Golden Gate Park'&&/golden gate park/i.test(e.venue||'')){sf.event=e;sf.score+=6}}}valid.sort((a,b)=>b.score-a.score);current=all;draw(choose(all));status.textContent=valid.length?'Weekend '+sat+' – '+sun+' · Ranked by hourly forecast sunshine, warmth, rain risk, driving and available local events. Activity order favors outdoor sunshine and sensible meal times. Confirm venue hours; schedules are estimates. Food stops are editorial suggestions; check hours.':'Forecast unavailable. Showing evergreen ideas, not weather-ranked picks.'})})();
