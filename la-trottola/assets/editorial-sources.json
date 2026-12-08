@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "name": "Marin Mommies",
+      "url": "https://www.marinmommies.com/",
+      "region": "Marin",
+      "mode": "editorial discovery",
+      "automated": false
+    },
+    {
+      "name": "510 Families",
+      "url": "https://www.510families.com/",
+      "region": "East Bay",
+      "mode": "editorial discovery",
+      "automated": false
+    },
+    {
+      "name": "Stumbl",
+      "url": "https://stumblapp.com/",
+      "region": "Bay Area",
+      "mode": "editorial discovery",
+      "automated": false
+    },
+    {
+      "name": "Little Days Out",
+      "url": "https://www.littledaysout.com/locations/peninsula",
+      "region": "Peninsula",
+      "mode": "access unverified",
+      "automated": false
+    },
+    {
+      "name": "SF Children & Nature",
+      "url": "https://sfchildrennature.org/events/category/for-families/photo/",
+      "region": "San Francisco",
+      "mode": "organizer calendar",
+      "automated": false
+    },
+    {
+      "name": "SF Recreation & Parks",
+      "url": "https://sfrecpark.org/",
+      "region": "San Francisco",
+      "mode": "official verification",
+      "automated": false
+    },
+    {
+      "name": "SF Public Library",
+      "url": "https://sfpl.org/events",
+      "region": "San Francisco",
+      "mode": "official verification",
+      "automated": false
+    },
+    {
+      "name": "East Bay Regional Parks",
+      "url": "https://www.ebparks.org/",
+      "region": "East Bay",
+      "mode": "official verification",
+      "automated": false
+    }
+  ],
+  "policy": "Discovery sources are leads, not permission to scrape. Verify with organizers, use original summaries and attribution, and enable automated ingestion only after terms and access review."
+}
