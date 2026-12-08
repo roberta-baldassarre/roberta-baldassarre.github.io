@@ -63,6 +63,13 @@
       "region": "Peninsula and South Bay",
       "mode": "editorial hiking discovery",
       "automated": false
+    },
+    {
+      "name": "Monocle Travel",
+      "url": "https://monocle.com/travel/",
+      "region": "Global",
+      "mode": "editorial and travel design inspiration; access unverified",
+      "automated": false
     }
   ],
   "policy": "Discovery sources are leads, not permission to scrape. Verify with organizers, use original summaries and attribution, and enable automated ingestion only after terms and access review."
