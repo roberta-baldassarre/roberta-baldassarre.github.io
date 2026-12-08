@@ -56,6 +56,13 @@
       "region": "East Bay",
       "mode": "official verification",
       "automated": false
+    },
+    {
+      "name": "Peninsula Open Space Trust (POST)",
+      "url": "https://openspacetrust.org/",
+      "region": "Peninsula and South Bay",
+      "mode": "editorial hiking discovery",
+      "automated": false
     }
   ],
   "policy": "Discovery sources are leads, not permission to scrape. Verify with organizers, use original summaries and attribution, and enable automated ingestion only after terms and access review."
