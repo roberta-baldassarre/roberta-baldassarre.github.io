@@ -91,6 +91,20 @@
       "region": "Coverage unverified",
       "mode": "camp discovery reference; verify details with providers",
       "automated": false
+    },
+    {
+      "name": "Families Love Travel",
+      "url": "https://familieslovetravel.com/",
+      "region": "International",
+      "mode": "Editorial research leads; verify with providers; access review pending",
+      "automated": false
+    },
+    {
+      "name": "Parenthood Adventures",
+      "url": "https://parenthoodadventures.com/",
+      "region": "International",
+      "mode": "Editorial research leads; verify with providers; access review pending",
+      "automated": false
     }
   ],
   "policy": "Discovery sources are leads, not permission to scrape. Verify with organizers, use original summaries and attribution, and enable automated ingestion only after terms and access review."
