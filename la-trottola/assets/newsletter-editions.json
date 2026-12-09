@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "editions": [
+    {
+      "id": "sample-01",
+      "status": "draft",
+      "sentAt": null,
+      "items": [
+        {
+          "slot": "day",
+          "key": "glen-ellen",
+          "title": "A little escape to Glen Ellen.",
+          "description": "French pastries and woodland walks.",
+          "url": "glen-ellen.html",
+          "verified": false
+        },
+        {
+          "slot": "weekend",
+          "key": "monterey",
+          "title": "Two days by the sea.",
+          "description": "Aquarium adventures and waterfront strolls.",
+          "url": "monterey.html",
+          "verified": false
+        },
+        {
+          "slot": "long-weekend",
+          "key": "calistoga",
+          "title": "Slow mornings in Calistoga.",
+          "description": "Little trains and mineral pools.",
+          "url": "calistoga.html",
+          "verified": false
+        },
+        {
+          "slot": "week",
+          "key": "tuscany",
+          "title": "Dreaming of Tuscany.",
+          "description": "Future itinerary inspiration.",
+          "url": "holiday.html",
+          "verified": false
+        },
+        {
+          "slot": "hike",
+          "key": "brooks-falls",
+          "title": "Woodland discoveries in Pacifica.",
+          "description": "Research candidate; conditions need checking.",
+          "url": "nature-outings.html",
+          "verified": false
+        },
+        {
+          "slot": "playground",
+          "key": "magical-bridge-redwood-city",
+          "title": "A little magic in Redwood City.",
+          "description": "Research candidate; practical details need checking.",
+          "url": "play.html",
+          "verified": false
+        }
+      ]
+    }
+  ]
+}
