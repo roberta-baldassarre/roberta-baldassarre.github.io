@@ -2,7 +2,7 @@ const menu=document.querySelector('.menu');menu?.addEventListener('click',()=>{c
 // Close the mobile menu from the keyboard and after choosing a destination.
 function closeSiteMenu(){if(!menu)return;menu.setAttribute('aria-expanded','false');document.querySelector('header')?.classList.remove('open')}
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu?.getAttribute('aria-expanded')==='true'){closeSiteMenu();menu.focus()}});
-const primary=document.querySelector('header #navigation');if(primary){const page=location.pathname.split('/').pop()||'index.html';const links=[['Stay','stay.html'],['Camps','camps.html'],['Explore','explore.html'],['Plan','holiday.html'],['Saved','adventures.html'],['Sign in ↗','signin.html']];primary.replaceChildren();for(const [name,href] of links){const a=document.createElement('a');a.href=href;a.textContent=name;if(page===href)a.setAttribute('aria-current','page');if(href==='signin.html')a.className='signin';primary.append(a)}}
+const primary=document.querySelector('header #navigation');if(primary){const page=location.pathname.split('/').pop()||'index.html';const links=[['San Francisco','san-francisco.html'],['Stay','stay.html'],['Camps','camps.html'],['Explore','explore.html'],['Plan','holiday.html'],['Saved','adventures.html'],['Sign in ↗','signin.html']];primary.replaceChildren();for(const [name,href] of links){const a=document.createElement('a');a.href=href;a.textContent=name;if(page===href)a.setAttribute('aria-current','page');if(href==='signin.html')a.className='signin';primary.append(a)}}
 document.querySelectorAll('#navigation a').forEach(link=>link.addEventListener('click',closeSiteMenu));
 
 // Shared mobile navigation; existing desktop links and content remain accessible.
