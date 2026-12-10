@@ -1,1 +1,108 @@
-{"updated":null,"weekend_start":null,"weekend_end":null,"status":"pending","events":[]}
+{
+  "updated": "2026-12-09T22:15:20.429880-08:00",
+  "weekend_start": "2026-12-12",
+  "weekend_end": "2026-12-13",
+  "status": "ok",
+  "events": [
+    {
+      "title": "Help Nature Thrive in the Presidio!",
+      "start": "2026-12-12 09:00:00",
+      "end": "2026-12-12 12:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/help-nature-thrive-at-the-presidio/2026-12-12/",
+      "venue": "Presidio Visitor Center",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Garden for the Environment Community Workday",
+      "start": "2026-12-12 10:00:00",
+      "end": "2026-12-12 15:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/garden-for-the-environment/2026-12-12/",
+      "venue": "Garden For the Environment",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Green Hairstreak Butterfly Corridor Planting Day",
+      "start": "2026-12-12 10:00:00",
+      "end": "2026-12-12 12:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/green-hairstreak-butterfly-corridor-planting-day/2026-12-12/",
+      "venue": "",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Green Hairstreak Butterfly Corridor Planting Workday",
+      "start": "2026-12-12 10:00:00",
+      "end": "2026-12-12 12:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/green-hairstreak-butterfly-corridor-planting-workday/2026-12-12/",
+      "venue": "",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Volunteer at Visitacion Valley Greenway and McLaren Native Plant Garden",
+      "start": "2026-12-12 10:00:00",
+      "end": "2026-12-12 12:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/volunteer-at-visitacion-valley-greenway-and-mclaren-native-plant-garden/2026-12-12/",
+      "venue": "",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Teen Gardening at Merced Branch Library",
+      "start": "2026-12-12 11:00:00",
+      "end": "2026-12-12 12:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/activity-gardening-9/2026-12-12/",
+      "venue": "Merced Branch Library",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Meet an Animal Ambassador @ Randall Museum",
+      "start": "2026-12-12 11:30:00",
+      "end": "2026-12-12 12:30:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/meet-the-animal-keepers-randall-museum-2/2026-12-12/",
+      "venue": "Randall Museum",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Alemany Farm Community Workday",
+      "start": "2026-12-12 13:00:00",
+      "end": "2026-12-12 17:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/alemany-farm-2/2026-12-12/",
+      "venue": "Alemany Farm",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Bayview Beautification Day",
+      "start": "2026-12-13 11:00:00",
+      "end": "2026-12-13 12:30:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/bayview-beautification-day/2026-12-13/",
+      "venue": "Bayview Playground @ MLK Pool",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Community Rowing Day with Rocking the Boat",
+      "start": "2026-12-13 11:00:00",
+      "end": "2026-12-13 14:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/community-rowing-day-with-rocking-the-boat/2026-12-13/",
+      "venue": "India Basin Waterfront Park",
+      "cost": "",
+      "source": "SF Children & Nature"
+    }
+  ]
+}
