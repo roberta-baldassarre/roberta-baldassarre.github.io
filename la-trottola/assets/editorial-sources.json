@@ -105,6 +105,13 @@
       "region": "International",
       "mode": "Editorial research leads; verify with providers; access review pending",
       "automated": false
+    },
+    {
+      "name": "Ronnie’s Awesome List",
+      "url": "https://www.ronniesawesomelist.com/",
+      "region": "Bay Area",
+      "mode": "Local events and newsletter discovery; verify event details with organizers; access review pending",
+      "automated": false
     }
   ],
   "policy": "Discovery sources are leads, not permission to scrape. Verify with organizers, use original summaries and attribution, and enable automated ingestion only after terms and access review."
