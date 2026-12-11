@@ -126,6 +126,13 @@
       "region": "San Francisco Bay Area",
       "mode": "Free and affordable event discovery; screen for family suitability and sponsored listings; verify with organizers; access review pending",
       "automated": false
+    },
+    {
+      "name": "Little City SF",
+      "url": null,
+      "region": "San Francisco",
+      "mode": "Weekly local family newsletter by Kate Rapisarda; user-shared edition dated December 11 2026; discover neighborhood events and verify with organizers; public URL and access pending",
+      "automated": false
     }
   ],
   "policy": "Discovery sources are leads, not permission to scrape. Verify with organizers, use original summaries and attribution, and enable automated ingestion only after terms and access review."
