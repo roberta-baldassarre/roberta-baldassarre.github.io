@@ -112,6 +112,13 @@
       "region": "Bay Area",
       "mode": "Local events and newsletter discovery; verify event details with organizers; access review pending",
       "automated": false
+    },
+    {
+      "name": "Local Kiddo",
+      "url": "https://localkiddo.com/",
+      "region": "Coverage pending verification",
+      "mode": "User-suggested family discovery research lead; review coverage, access and organizer sources before use",
+      "automated": false
     }
   ],
   "policy": "Discovery sources are leads, not permission to scrape. Verify with organizers, use original summaries and attribution, and enable automated ingestion only after terms and access review."
