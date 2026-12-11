@@ -119,6 +119,13 @@
       "region": "Coverage pending verification",
       "mode": "User-suggested family discovery research lead; review coverage, access and organizer sources before use",
       "automated": false
+    },
+    {
+      "name": "Funcheap SF",
+      "url": "https://sf.funcheap.com/",
+      "region": "San Francisco Bay Area",
+      "mode": "Free and affordable event discovery; screen for family suitability and sponsored listings; verify with organizers; access review pending",
+      "automated": false
     }
   ],
   "policy": "Discovery sources are leads, not permission to scrape. Verify with organizers, use original summaries and attribution, and enable automated ingestion only after terms and access review."
