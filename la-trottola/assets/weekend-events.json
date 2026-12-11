@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:15:20.429880-08:00",
+  "updated": "2026-12-11T00:03:12.993464-08:00",
   "weekend_start": "2026-12-12",
   "weekend_end": "2026-12-13",
   "status": "ok",
@@ -30,16 +30,6 @@
       "end": "2026-12-12 12:00:00",
       "all_day": false,
       "url": "https://sfchildrennature.org/event/green-hairstreak-butterfly-corridor-planting-day/2026-12-12/",
-      "venue": "",
-      "cost": "",
-      "source": "SF Children & Nature"
-    },
-    {
-      "title": "Green Hairstreak Butterfly Corridor Planting Workday",
-      "start": "2026-12-12 10:00:00",
-      "end": "2026-12-12 12:00:00",
-      "all_day": false,
-      "url": "https://sfchildrennature.org/event/green-hairstreak-butterfly-corridor-planting-workday/2026-12-12/",
       "venue": "",
       "cost": "",
       "source": "SF Children & Nature"
