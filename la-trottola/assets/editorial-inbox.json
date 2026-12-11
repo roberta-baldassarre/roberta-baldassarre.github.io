@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "policy": "Research leads only. Never publish as verified events until official organizer details, dates, age suitability and access are checked. Do not reproduce private newsletter text.",
+  "items": [
+    {
+      "id": "randall-winter-2026",
+      "title": "Randall Museum winter crafts and snowball games",
+      "source": "Little City SF",
+      "sourceDate": "2026-12-11",
+      "window": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "region": "San Francisco",
+      "status": "pending_verification",
+      "experience": "research",
+      "officialSource": null
+    },
+    {
+      "id": "noe-tuba-2026",
+      "title": "Noe Valley tuba choir",
+      "source": "Little City SF",
+      "sourceDate": "2026-12-11",
+      "window": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "region": "San Francisco",
+      "status": "pending_verification",
+      "experience": "research",
+      "officialSource": null
+    },
+    {
+      "id": "transamerica-market-2026",
+      "title": "Holiday market near Transamerica Pyramid",
+      "source": "Little City SF",
+      "sourceDate": "2026-12-11",
+      "window": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "region": "San Francisco",
+      "status": "pending_verification",
+      "experience": "research",
+      "officialSource": null
+    }
+  ]
+}
