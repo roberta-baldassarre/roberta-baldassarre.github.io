@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:02:00.502883-08:00",
+  "updated": "2026-12-17T12:33:05.870595-08:00",
   "weekend_start": "2026-12-19",
   "weekend_end": "2026-12-20",
   "status": "ok",
@@ -19,7 +19,7 @@
       "start": "2026-12-19 08:00:00",
       "end": "2026-12-19 12:00:00",
       "all_day": false,
-      "url": "https://sfchildrennature.org/event/volunteer-at-visitacion-valley-greenway-and-mclaren-native-plant-garden/2026-12-19/",
+      "url": "https://sfchildrennature.org/event/volunteer-at-visitacion-valley-greenway-and-mclaren-native-plant-garden/",
       "venue": "",
       "cost": "",
       "source": "SF Children & Nature"
@@ -61,6 +61,16 @@
       "all_day": false,
       "url": "https://sfchildrennature.org/event/green-hairstreak-butterfly-corridor-planting-day/2026-12-19/",
       "venue": "",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Guided Hike at Glen Canyon Park",
+      "start": "2026-12-19 10:00:00",
+      "end": "2026-12-19 11:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/guided-hike-at-glen-canyon-park/",
+      "venue": "George Christopher Playground",
       "cost": "",
       "source": "SF Children & Nature"
     },
