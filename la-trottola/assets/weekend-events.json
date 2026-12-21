@@ -1,115 +1,35 @@
 {
-  "updated": "2026-12-20T12:00:09.999272-08:00",
-  "weekend_start": "2026-12-19",
-  "weekend_end": "2026-12-20",
+  "updated": "2026-12-21T14:59:32.010599-08:00",
+  "weekend_start": "2026-12-26",
+  "weekend_end": "2026-12-27",
   "status": "ok",
   "events": [
     {
-      "title": "Birding the Hill @ Randall Museum",
-      "start": "2026-12-19 08:00:00",
-      "end": "2026-12-19 10:00:00",
-      "all_day": false,
-      "url": "https://sfchildrennature.org/event/birding-the-hill/2026-12-19/",
-      "venue": "Randall Museum",
-      "cost": "",
-      "source": "SF Children & Nature"
-    },
-    {
-      "title": "Volunteer at Visitacion Valley Greenway and McLaren Native Plant Garden",
-      "start": "2026-12-19 08:00:00",
-      "end": "2026-12-19 12:00:00",
-      "all_day": false,
-      "url": "https://sfchildrennature.org/event/volunteer-at-visitacion-valley-greenway-and-mclaren-native-plant-garden/",
-      "venue": "",
-      "cost": "",
-      "source": "SF Children & Nature"
-    },
-    {
-      "title": "Join Sutro Stewards for Trail and Habitat Stewardship Volunteer Day",
-      "start": "2026-12-19 08:45:00",
-      "end": "2026-12-19 12:30:00",
-      "all_day": false,
-      "url": "https://sfchildrennature.org/event/6313/2026-12-19/",
-      "venue": "Mount Sutro",
-      "cost": "",
-      "source": "SF Children & Nature"
-    },
-    {
-      "title": "Help Nature Thrive in the Presidio!",
-      "start": "2026-12-19 09:00:00",
-      "end": "2026-12-19 12:00:00",
-      "all_day": false,
-      "url": "https://sfchildrennature.org/event/help-nature-thrive-at-the-presidio/2026-12-19/",
-      "venue": "Presidio Visitor Center",
-      "cost": "",
-      "source": "SF Children & Nature"
-    },
-    {
-      "title": "Garden for the Environment Community Workday",
-      "start": "2026-12-19 10:00:00",
-      "end": "2026-12-19 15:00:00",
-      "all_day": false,
-      "url": "https://sfchildrennature.org/event/garden-for-the-environment/2026-12-19/",
-      "venue": "Garden For the Environment",
-      "cost": "",
-      "source": "SF Children & Nature"
-    },
-    {
-      "title": "Green Hairstreak Butterfly Corridor Planting Day",
-      "start": "2026-12-19 10:00:00",
-      "end": "2026-12-19 12:00:00",
-      "all_day": false,
-      "url": "https://sfchildrennature.org/event/green-hairstreak-butterfly-corridor-planting-day/2026-12-19/",
-      "venue": "",
-      "cost": "",
-      "source": "SF Children & Nature"
-    },
-    {
-      "title": "Guided Hike at Glen Canyon Park",
-      "start": "2026-12-19 10:00:00",
-      "end": "2026-12-19 11:00:00",
-      "all_day": false,
-      "url": "https://sfchildrennature.org/event/guided-hike-at-glen-canyon-park/",
-      "venue": "George Christopher Playground",
-      "cost": "",
-      "source": "SF Children & Nature"
-    },
-    {
       "title": "Teen Gardening at Merced Branch Library",
-      "start": "2026-12-19 11:00:00",
-      "end": "2026-12-19 12:00:00",
+      "start": "2026-12-26 11:00:00",
+      "end": "2026-12-26 12:00:00",
       "all_day": false,
-      "url": "https://sfchildrennature.org/event/activity-gardening-9/2026-12-19/",
+      "url": "https://sfchildrennature.org/event/activity-gardening-9/2026-12-26/",
       "venue": "Merced Branch Library",
       "cost": "",
       "source": "SF Children & Nature"
     },
     {
       "title": "Meet an Animal Ambassador @ Randall Museum",
-      "start": "2026-12-19 11:30:00",
-      "end": "2026-12-19 12:30:00",
+      "start": "2026-12-26 11:30:00",
+      "end": "2026-12-26 12:30:00",
       "all_day": false,
-      "url": "https://sfchildrennature.org/event/meet-the-animal-keepers-randall-museum-2/2026-12-19/",
+      "url": "https://sfchildrennature.org/event/meet-the-animal-keepers-randall-museum-2/2026-12-26/",
       "venue": "Randall Museum",
       "cost": "",
       "source": "SF Children & Nature"
     },
     {
       "title": "Alemany Farm Community Workday",
-      "start": "2026-12-19 13:00:00",
-      "end": "2026-12-19 17:00:00",
+      "start": "2026-12-26 13:00:00",
+      "end": "2026-12-26 17:00:00",
       "all_day": false,
-      "url": "https://sfchildrennature.org/event/alemany-farm-2/2026-12-19/",
-      "venue": "Alemany Farm",
-      "cost": "",
-      "source": "SF Children & Nature"
-    },
-    {
-      "title": "Alemany Farm Native Plant Volunteer Day",
-      "start": "2026-12-19 13:00:00",
-      "end": "2026-12-19 16:30:00",
-      "all_day": false,
-      "url": "https://sfchildrennature.org/event/alemany-farm-3/2026-12-19/",
+      "url": "https://sfchildrennature.org/event/alemany-farm-2/2026-12-26/",
       "venue": "Alemany Farm",
       "cost": "",
       "source": "SF Children & Nature"
