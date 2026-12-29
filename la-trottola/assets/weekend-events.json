@@ -1,36 +1,86 @@
 {
-  "updated": "2026-12-27T12:38:09.015053-08:00",
-  "weekend_start": "2026-12-26",
-  "weekend_end": "2026-12-27",
+  "updated": "2026-12-28T16:36:56.105966-08:00",
+  "weekend_start": "2027-01-02",
+  "weekend_end": "2027-01-03",
   "status": "ok",
   "events": [
     {
-      "title": "Teen Gardening at Merced Branch Library",
-      "start": "2026-12-26 11:00:00",
-      "end": "2026-12-26 12:00:00",
+      "title": "Join Sutro Stewards for Trail and Habitat Stewardship Volunteer Day",
+      "start": "2027-01-02 08:45:00",
+      "end": "2027-01-02 12:30:00",
       "all_day": false,
-      "url": "https://sfchildrennature.org/event/activity-gardening-9/2026-12-26/",
-      "venue": "Merced Branch Library",
+      "url": "https://sfchildrennature.org/event/join-sutro-steward-for-trail-and-habitat-stewardship-volunteer-days/2027-01-02/",
+      "venue": "Mount Sutro",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Volunteer with Friends of Lafayette Park",
+      "start": "2027-01-02 09:00:00",
+      "end": "2027-01-02 12:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/friends-of-lafayette-park/2027-01-02/",
+      "venue": "Lafayette Park",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Garden for the Environment Community Workday",
+      "start": "2027-01-02 10:00:00",
+      "end": "2027-01-02 15:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/garden-for-the-environment/2027-01-02/",
+      "venue": "Garden For the Environment",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Ocean Beach Clean-ups",
+      "start": "2027-01-02 10:00:00",
+      "end": "2027-01-02 13:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/ocean-beach-clean-ups/2027-01-02/",
+      "venue": "Ocean Beach",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Black Point Historic Gardens Restoration Project",
+      "start": "2027-01-02 10:00:00",
+      "end": "2027-01-02 13:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/black-point-historic-gardens-2-2/2027-01-02/",
+      "venue": "Black point Historic Gardens",
       "cost": "",
       "source": "SF Children & Nature"
     },
     {
       "title": "Meet an Animal Ambassador @ Randall Museum",
-      "start": "2026-12-26 11:30:00",
-      "end": "2026-12-26 12:30:00",
+      "start": "2027-01-02 11:30:00",
+      "end": "2027-01-02 12:30:00",
       "all_day": false,
-      "url": "https://sfchildrennature.org/event/meet-the-animal-keepers-randall-museum-2/2026-12-26/",
+      "url": "https://sfchildrennature.org/event/meet-the-animal-keepers-randall-museum-2/2027-01-02/",
       "venue": "Randall Museum",
       "cost": "",
       "source": "SF Children & Nature"
     },
     {
       "title": "Alemany Farm Community Workday",
-      "start": "2026-12-26 13:00:00",
-      "end": "2026-12-26 17:00:00",
+      "start": "2027-01-02 13:00:00",
+      "end": "2027-01-02 17:00:00",
       "all_day": false,
-      "url": "https://sfchildrennature.org/event/alemany-farm-2/2026-12-26/",
+      "url": "https://sfchildrennature.org/event/alemany-farm-2/2027-01-02/",
       "venue": "Alemany Farm",
+      "cost": "",
+      "source": "SF Children & Nature"
+    },
+    {
+      "title": "Surfrider Foundation Beach Clean-up",
+      "start": "2027-01-03 10:00:00",
+      "end": "2027-01-03 12:00:00",
+      "all_day": false,
+      "url": "https://sfchildrennature.org/event/surfrider-foundation-san-francisco-chapter/2027-01-03/",
+      "venue": "Ocean Beach",
       "cost": "",
       "source": "SF Children & Nature"
     }
